@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 
-const DONATE_URL = 'https://give.wellspring.ca/purple-hope';
+const DONATE_URL = 'https://lhsf.donordrive.com/events/1031';
 
 export default function Research() {
   const [visible, setVisible] = useState(false);
@@ -55,7 +55,7 @@ export default function Research() {
           {[
             { title: 'The Detection Problem', body: 'The pancreas is located deep within the abdomen, making tumours nearly impossible to detect early. There is currently no standard screening test for pancreatic cancer. Most patients have no symptoms until the cancer has already spread, which is why so many cases are caught too late for surgery or curative treatment.' },
             { title: 'The Funding Gap', body: 'Despite being the fourth leading cause of cancer death in Canada, pancreatic cancer receives far less attention and funding than cancers like breast or prostate cancer. That means fewer support programs, fewer resources, and fewer options for patients and their families.' },
-            { title: 'How Your Donation Helps', body: 'Every dollar raised through Purple Hope goes directly to Wellspring Cancer Support London, supporting pancreatic cancer patients and their families right here in our community. Your donation funds programs, resources, and care for those who need it most.' },
+            { title: 'How Your Donation Helps', body: 'Every dollar raised through Purple Hope goes to the Baker Centre for Pancreatic Cancer at London Health Sciences Centre, through London Health Sciences Foundation. Your donation supports pancreatic cancer care and research right here in our community.' },
           ].map(({ title, body }, i) => (
             <div key={title} style={fadeUp(0.15 * i)}>
               <h3 className="text-2xl mb-3" style={{ fontFamily: 'var(--font-bebas)' }}>{title}</h3>
@@ -68,10 +68,9 @@ export default function Research() {
         <div style={fadeUp(0.2)} className="bg-zinc-800 rounded-lg p-6 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <h3 className="text-3xl mb-2" style={{ fontFamily: 'var(--font-bebas)' }}>Ready to make a difference?</h3>
-            <p className="text-gray-400 text-sm">Donations go directly to Wellspring Cancer Support London in support of pancreatic cancer patients.</p>
+            <p className="text-gray-400 text-sm">Donations go to the Baker Centre for Pancreatic Cancer at London Health Sciences Centre.</p>
           </div>
-          
-            <a href={DONATE_URL}
+          <a href={DONATE_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="bg-gradient-to-r from-purple-600 to-blue-400 hover:opacity-90 text-white px-8 py-4 text-lg font-bold uppercase rounded-full tracking-wide whitespace-nowrap transition-opacity duration-200"

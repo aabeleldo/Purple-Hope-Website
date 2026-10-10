@@ -8,7 +8,7 @@ const videos = [
   '/videos/lab.mp4',
 ];
 
-const DONATE_URL = 'https://give.wellspring.ca/purple-hope';
+const DONATE_URL = 'https://lhsf.donordrive.com/events/1031';
 
 export default function Hero() {
   const [current, setCurrent] = useState(0);
@@ -65,8 +65,7 @@ export default function Hero() {
           Pancreatic cancer can't wait. Neither can we.
         </p>
         <div style={fadeUp(0.5)} className="flex gap-4 flex-wrap items-center">
-          
-            <a href={DONATE_URL}
+          <a href={DONATE_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="bg-gradient-to-r from-purple-600 to-blue-400 hover:opacity-90 text-white px-8 py-4 text-lg font-bold uppercase rounded-full tracking-wide transition-opacity duration-200"

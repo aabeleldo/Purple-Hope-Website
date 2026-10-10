@@ -1,6 +1,6 @@
 'use client';
 
-const DONATE_URL = 'https://give.wellspring.ca/purple-hope';
+const DONATE_URL = 'https://lhsf.donordrive.com/events/1031';
 
 export default function Mission() {
   const goal = 10000;
@@ -18,7 +18,7 @@ export default function Mission() {
           </h2>
           <div className="w-16 h-1 bg-purple-500 mb-6" />
           <p className="text-gray-300 text-base md:text-lg max-w-2xl leading-relaxed">
-            Every dollar we raise goes directly to Wellspring Cancer Support London to support pancreatic cancer patients and their families. Help us hit our goal.
+            Every dollar we raise goes to the Baker Centre for Pancreatic Cancer at London Health Sciences Centre, through London Health Sciences Foundation, to support pancreatic cancer care and research. Help us hit our goal.
           </p>
         </div>
 
@@ -54,11 +54,10 @@ export default function Mission() {
           <div>
             <h3 className="text-3xl mb-2" style={{ fontFamily: 'var(--font-bebas)' }}>Ready to make a difference?</h3>
             <p className="text-gray-400 text-sm max-w-lg">
-              Donations go directly to Wellspring Cancer Support London in support of pancreatic cancer patients.
+              Donations go to the Baker Centre for Pancreatic Cancer at London Health Sciences Centre.
             </p>
           </div>
-          
-            <a href={DONATE_URL}
+          <a href={DONATE_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="bg-gradient-to-r from-purple-600 to-blue-400 hover:opacity-90 text-white px-8 py-4 text-lg font-bold uppercase rounded-full tracking-wide whitespace-nowrap transition-opacity duration-200"

@@ -1,7 +1,7 @@
 import { FaTiktok, FaInstagram } from 'react-icons/fa';
 import { SiGmail } from 'react-icons/si';
 
-const DONATE_URL = 'https://give.wellspring.ca/purple-hope';
+const DONATE_URL = 'https://lhsf.donordrive.com/events/1031';
 
 export default function Footer() {
   return (
@@ -16,7 +16,7 @@ export default function Footer() {
             style={{ height: '200px', width: 'auto', objectFit: 'contain', transform: 'scaleX(1.15)', marginBottom: '0.75rem' }}
           />
           <p className="text-gray-400 text-sm mt-3 max-w-xs">
-            A student-led fundraising campaign supporting pancreatic cancer patients and families in partnership with Wellspring Cancer Support London.
+            A student-led fundraising campaign supporting the Baker Centre for Pancreatic Cancer at London Health Sciences Centre, in partnership with London Health Sciences Foundation.
           </p>
         </div>
 
@@ -47,7 +47,7 @@ export default function Footer() {
           <div>
             <h4 className="text-gray-400 uppercase tracking-widest text-xs font-bold mb-4">Resources</h4>
             <ul className="space-y-3 text-sm">
-              <li><a href="https://wellspringlondon.ca" target="_blank" rel="noopener noreferrer" className="hover:text-purple-400 transition">Wellspring Cancer Support London</a></li>
+              <li><a href="https://www.lhsc.on.ca/baker-centre" target="_blank" rel="noopener noreferrer" className="hover:text-purple-400 transition">Baker Centre for Pancreatic Cancer</a></li>
               <li><a href="#research" className="hover:text-purple-400 transition">About Pancreatic Cancer</a></li>
             </ul>
           </div>
@@ -58,7 +58,12 @@ export default function Footer() {
       <div className="border-t border-gray-800" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-10 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
-        <p className="text-gray-500 text-sm">© 2026 Purple Hope. All rights reserved.</p>
+        <div className="text-center md:text-left">
+          <p className="text-gray-500 text-sm">© 2026 Purple Hope. All rights reserved.</p>
+          <p className="text-gray-600 text-xs mt-1">
+            Donations are processed by London Health Sciences Foundation, charitable registration number 89478-1475-RR0001.
+          </p>
+        </div>
         <div className="flex items-center gap-5 text-gray-400">
           <a href="https://instagram.com/purplehope.ca" target="_blank" rel="noopener noreferrer" className="hover:text-white transition"><FaInstagram size={20} /></a>
           <a href="https://tiktok.com/@purplehope.ca" target="_blank" rel="noopener noreferrer" className="hover:text-white transition"><FaTiktok size={20} /></a>
