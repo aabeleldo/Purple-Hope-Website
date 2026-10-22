@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { label: 'Contact', href: '#contact' },
 ];
 
-const DONATE_URL = 'https://give.wellspring.ca/purple-hope';
+const DONATE_URL = 'https://lhsf.donordrive.com/events/1031';
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
