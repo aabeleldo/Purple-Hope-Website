@@ -3,10 +3,10 @@
 const DONATE_URL = 'https://lhsf.donordrive.com/events/1031';
 
 export default function Mission() {
-  const goal = 10000;
-  const raised = 50;
+  const goal = 5000;
+  const raised = 280;
   const percentage = Math.min((raised / goal) * 100, 100);
-  const donors = 0;
+  const donors = 5;
 
   return (
     <section id="mission" className="bg-zinc-800 text-white py-24 px-6 md:px-10 scroll-mt-20">

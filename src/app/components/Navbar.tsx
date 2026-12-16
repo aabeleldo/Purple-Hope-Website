@@ -6,8 +6,9 @@ import { SiGmail } from 'react-icons/si';
 
 const NAV_LINKS = [
   { label: 'About', href: '#about' },
-  { label: 'Our Mission', href: '#mission' },
+  { label: 'Events', href: '#events' },
   { label: 'Research', href: '#research' },
+  { label: 'Our Mission', href: '#mission' },
   { label: 'Contact', href: '#contact' },
 ];
 

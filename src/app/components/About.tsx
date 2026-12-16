@@ -2,6 +2,13 @@
 
 import { useState, useEffect, useRef } from 'react';
 
+const team = [
+  { name: 'Ajil', role: 'Campaign Coordinator' },
+  { name: 'Aabel', role: 'Web Developer' },
+  { name: 'Noel', role: 'Graphic Designer & Branding' },
+  { name: 'Kevin', role: 'Accounting & Bookkeeping' },
+];
+
 export default function About() {
   const [visible, setVisible] = useState(false);
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -22,8 +29,7 @@ export default function About() {
   });
 
   return (
-    <section id="about" className="bg-zinc-900 text-white py-24 px-10">
-      <div className="max-w-7xl mx-auto" ref={sectionRef}>
+<section id="about" className="bg-zinc-900 text-white py-24 px-10">      <div className="max-w-7xl mx-auto" ref={sectionRef}>
 
         <div className="mb-16">
           <h2 style={{ fontFamily: 'var(--font-bebas)', ...fadeUp(0) }} className="text-6xl leading-tight mb-6">
@@ -60,29 +66,22 @@ export default function About() {
               <p className="text-gray-400 mt-1">most lethal major cancer, with the lowest survival rate of any common cancer</p>
             </div>
             <div className="border-l-4 border-purple-500 pl-6">
-              <p className="text-6xl font-black text-white">$10,000</p>
+              <p className="text-6xl font-black text-white">$5,000</p>
               <p className="text-gray-400 mt-1">our fundraising goal. Every dollar goes to the Baker Centre for Pancreatic Cancer</p>
             </div>
           </div>
         </div>
 
-        <div>
-          <h3 style={{ fontFamily: 'var(--font-bebas)', ...fadeUp(0.2) }} className="text-4xl mb-4">Meet The Team</h3>
-          <div style={fadeUp(0.3)} className="w-10 h-1 bg-purple-500 mb-8" />
-          <div className="grid grid-cols-2 md:grid-cols-5 gap-6">
-            {[
-              { name: 'Ajil', role: 'Campaign Coordinator', photo: '/images/placeholder.jpg' },
-              { name: 'Aabel', role: 'Web Developer & Campaign Registrar', photo: '/images/team/aabel.png' },
-              { name: 'Noel', role: 'Graphic Designer & Branding', photo: '/images/placeholder.jpg' },
-              { name: 'Kevin', role: 'Accounting & Bookkeeping', photo: '/images/team/kevin.png' },
-            ].map(({ name, role, photo }, i) => (
-              <div key={name} style={fadeUp(0.1 * i)} className="flex flex-col items-center text-center">
-                <img src={photo} alt={name} className="w-28 h-28 rounded-full object-cover mb-4" />
-                <p className="text-white font-semibold text-lg">{name}</p>
-                <p className="text-gray-500 text-sm">{role}</p>
-              </div>
+        <div style={fadeUp(0.4)} className="border-t border-zinc-700 pt-10 text-center">
+          <p className="text-xs uppercase tracking-[0.3em] text-purple-400 mb-6">Built with hope by</p>
+          <ul className="flex flex-wrap justify-center gap-x-12 gap-y-6">
+            {team.map(({ name, role }) => (
+              <li key={name}>
+                <p className="text-2xl tracking-wide" style={{ fontFamily: 'var(--font-bebas)' }}>{name}</p>
+                <p className="text-gray-500 text-xs mt-1">{role}</p>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
 
       </div>
